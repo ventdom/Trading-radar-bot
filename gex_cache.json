@@ -4,8 +4,8 @@
     "gex_value": 58542388.69703838,
     "gex_regime": "POSITIVO (Stabilit\u00e0/Mean Reversion)",
     "LMT": {
-        "data": "2026-12-08",
-        "gex_value": 3492575.522468048,
+        "data": "2026-12-09",
+        "gex_value": 4342502.651129708,
         "gex_regime": "POSITIVO (Stabilit\u00e0)"
     },
     "JPM": {
@@ -24,13 +24,13 @@
         "gex_regime": "POSITIVO (Stabilit\u00e0)"
     },
     "XOM": {
-        "data": "2026-12-08",
-        "gex_value": 2701550.1848711846,
+        "data": "2026-12-09",
+        "gex_value": 2786168.2725560684,
         "gex_regime": "POSITIVO (Stabilit\u00e0)"
     },
     "LLY": {
-        "data": "2026-12-08",
-        "gex_value": 14077803.564701296,
+        "data": "2026-12-09",
+        "gex_value": 20629927.30287037,
         "gex_regime": "POSITIVO (Stabilit\u00e0)"
     }
 }
