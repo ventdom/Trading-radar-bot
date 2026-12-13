@@ -4,8 +4,8 @@
     "gex_value": 58542388.69703838,
     "gex_regime": "POSITIVO (Stabilit\u00e0/Mean Reversion)",
     "LMT": {
-        "data": "2026-12-12",
-        "gex_value": 8243582.9444648335,
+        "data": "2026-12-13",
+        "gex_value": 7887387.105880305,
         "gex_regime": "POSITIVO (Stabilit\u00e0)"
     },
     "JPM": {
@@ -14,8 +14,8 @@
         "gex_regime": "POSITIVO (Stabilit\u00e0)"
     },
     "AAPL": {
-        "data": "2026-12-12",
-        "gex_value": -30786494.5305119,
+        "data": "2026-12-13",
+        "gex_value": -4028199.7943440094,
         "gex_regime": "NEGATIVO (Volatilit\u00e0)"
     },
     "NVDA": {
@@ -29,8 +29,8 @@
         "gex_regime": "POSITIVO (Stabilit\u00e0)"
     },
     "LLY": {
-        "data": "2026-12-12",
-        "gex_value": 5382670.343677552,
+        "data": "2026-12-13",
+        "gex_value": 9485121.256572746,
         "gex_regime": "POSITIVO (Stabilit\u00e0)"
     }
 }
